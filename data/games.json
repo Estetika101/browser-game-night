@@ -5584,6 +5584,19 @@
    "last_checked": "2026-12-21"
   },
   {
+   "name": "Word Impostor",
+   "url": "https://www.wordimpostor.com/",
+   "category": "word",
+   "players": "3–10",
+   "mode": "room",
+   "cost": "free+paid",
+   "provenance": "inspired",
+   "notes": "One player doesn't know the secret word; online rooms or one shared phone",
+   "genres": [
+    "deduction"
+   ]
+  },
+  {
    "name": "ImposterGame.net",
    "url": "https://impostergame.net/play",
    "category": "deduction",
