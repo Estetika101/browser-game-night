@@ -2,7 +2,7 @@
 
 [![link probe](https://github.com/drewbitt/browser-game-night/actions/workflows/verify.yml/badge.svg)](https://github.com/drewbitt/browser-game-night/actions/workflows/verify.yml) [![CC0](https://img.shields.io/badge/license-CC0_1.0-lightgrey.svg)](LICENSE)
 
-346 browser listings for game night in the room or on a call.
+347 browser listings for game night in the room or on a call.
 
 [Play tonight](#play-tonight) · [Find a title](#find-a-title) · [Browse games](#browse-games) · [Multi-game sites](#multi-game-sites) · [Virtual tables and tools](#virtual-tables-and-tools)
 
@@ -238,6 +238,7 @@ Open a title to compare browser versions. Player counts and setup are per versio
 | [Thereish](https://thereish.app/) | 2–6 | room link/code | browser original | no signup · Two words, everyone writes a bridge, and an AI grades how close the table landed |
 | [Woogles](https://woogles.io/) | 2 | lobby | adaptation | no signup · Competitive Scrabble rulesets, free and open source |
 | [Word Frontier](https://wordfrontier.io/) | varies | lobby | browser original | no signup · No-turn word game on one shared endless board; Weekly, Daily and Blitz public games plus private games · paid tier |
+| [Word Impostor](https://www.wordimpostor.com/) | 3–10 | room link/code | inspired | One player doesn't know the secret word; online rooms or one shared phone · paid tier |
 | [WordBan](https://wordban.io) | 2+ | room link/code | adaptation | no signup · Taboo with public quick play; English, Portuguese, Spanish |
 | [WordBlock Party Play](https://wordblock.app/party) | 2–16 | room link/code | inspired | no signup · Boggle-style private room: shared 4x4–6x6 grid, 30s–3min timer, invite link or QR for up to 16 players |
 | [WordClash](https://wordclash.app/) | 2 | room link/code | browser original | no signup · Real-time 1v1 word battle on a shared board; friend challenge links, pass-and-play or bot |
@@ -273,7 +274,7 @@ Open a title to compare browser versions. Player counts and setup are per versio
 
 ### Deduction
 
-**Also play** · [Chameleon (Find the Fox)](https://find-the-fox.com/) · [Imposketch](https://imposketch.io/) · [Imposter](https://imposter.app/online/) · [Quiz & Bluff](https://quizandbluff.com/en/) · [WhoDrew.io](https://whodrew.io/)
+**Also play** · [Chameleon (Find the Fox)](https://find-the-fox.com/) · [Imposketch](https://imposketch.io/) · [Imposter](https://imposter.app/online/) · [Quiz & Bluff](https://quizandbluff.com/en/) · [WhoDrew.io](https://whodrew.io/) · [Word Impostor](https://www.wordimpostor.com/)
 
 <details>
 <summary>Browse 58 multi-game sites</summary>
@@ -683,7 +684,7 @@ Phone and tablet apps for in-person nights; the browser list above is the primar
 
 ## Reading the tables
 
-Link check 2026-12-21 · 339 HTTP 200 · 1 redirected · 6 inconclusive.
+Link check 2026-12-21 · 339 HTTP 200 · 1 redirected · 6 inconclusive · 1 older or unchecked.
 
 The weekly probe checks web responses. Dated browser notes describe what opened during manual review. The [archive](data/games.json) records excluded links and their latest probe results.
 
